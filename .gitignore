@@ -1,0 +1,15 @@
+# Backups y temporales
+*.bak.*
+backups/
+scratch/
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+*.local
+
+# SO y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
